@@ -1,8 +1,8 @@
 <h1 align="center">Aaryan Shrestha</h1>
 
 <p align="center">
-  <b>Full Stack Developer</b><br>
-  web applications · APIs · data dashboards
+  <b>Full Stack Developer · AI Engineer</b><br>
+  web &amp; mobile applications · APIs · data dashboards
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
   Kathmandu, Nepal · BSc (Hons) Computer Science with AI · Softwarica College (Coventry University)
 </p>
 
-Full stack developer based in Kathmandu. I build web applications end to end — from database schema and API design to the interface people actually use — with a bias for clean code, fast load times and honest defaults. Currently working as an AI Engineer at [CoreCraft Technologies](https://www.corecraftnepal.com/), where I also build and maintain the company site.
+Full stack developer based in Kathmandu. I build web and mobile applications end to end — from database schema and API design to the interface people actually use — with a bias for clean code, fast load times and honest defaults. Currently working as an AI Engineer at [CoreCraft Technologies](https://www.corecraftnepal.com/), where I also build and maintain the company site.
 
 ## What I'm working on
 
@@ -93,4 +93,3 @@ Full stack developer based in Kathmandu. I build web applications end to end —
 
 - **Website** — [aaryanshrestha00.com.np](https://www.aaryanshrestha00.com.np)
 - **Email** — [aryanshrestha0307@gmail.com](mailto:aryanshrestha0307@gmail.com)
-- **Based in** — Kapan, Baluwakhani, Kathmandu
