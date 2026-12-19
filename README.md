@@ -85,8 +85,10 @@ Full stack developer based in Kathmandu. I build web and mobile applications end
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AryanShrest&show_icons=true&hide_border=true&bg_color=00000000&text_color=8b949e&title_color=57606a&icon_color=8b949e&count_private=false&hide=stars,issues,contribs&hide_rank=true" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryanShrest&layout=compact&hide_border=true&bg_color=00000000&text_color=8b949e&title_color=57606a&langs_count=6" alt="Most used languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=AryanShrest&show_icons=true&hide_border=true&bg_color=00000000&text_color=57606a&title_color=24292f&icon_color=57606a&count_private=false&hide=stars,issues,contribs&hide_rank=true#gh-light-mode-only" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=AryanShrest&show_icons=true&hide_border=true&bg_color=00000000&text_color=8b949e&title_color=c9d1d9&icon_color=8b949e&count_private=false&hide=stars,issues,contribs&hide_rank=true#gh-dark-mode-only" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryanShrest&layout=compact&hide_border=true&bg_color=00000000&text_color=57606a&title_color=24292f&langs_count=6#gh-light-mode-only" alt="Most used languages">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryanShrest&layout=compact&hide_border=true&bg_color=00000000&text_color=8b949e&title_color=c9d1d9&langs_count=6#gh-dark-mode-only" alt="Most used languages">
 </p>
 
 ## Connect
